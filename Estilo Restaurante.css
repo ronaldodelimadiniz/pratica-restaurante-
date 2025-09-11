@@ -1,0 +1,53 @@
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family: system-ui, sans-serif;}
+    header{background:var(--bg);}
+    .wrap{max-width:1100px;margin:0 auto;padding:26px 20px;}
+    .h-top h1{margin:0;font-weight:800;font-size:2rem}
+    .h-top h2{margin:6px 0 0 0;font-weight:800;font-size:1.6rem}
+    .rule{border-bottom:1px solid gray ; margin:22px 0 0 0}
+    
+    main{border-left: 1px solid gray;}
+    .container{max-width:1100px;margin:0 auto;padding:26px 20px}
+    .container::after{content:"";display:block;clear:both}
+    
+    
+    aside.sidebar{float:left;width:24%;box-sizing:border-box;padding:8px 18px 8px 0;border-right:1px solid var(--rule);}
+    main{float:right;width:76%;box-sizing:border-box;padding:0 0 40px 36px}
+    
+    
+    nav ul{list-style:none;padding:0;margin:0}
+    nav li{margin:12px 0}
+    nav a{display:block;color:var(--muted);font-weight:600}
+    
+    
+    .menu-title{font-size:1.7rem;margin:0 0 18px 0;font-weight:800}
+    
+    
+    .thumb{float:right;width:200px;height:auto;border-radius:6px;border:1px solid var(--rule);margin:4px 0 10px 18px}
+    
+    
+    .dish-list{max-width:640px}
+    .dish{margin-bottom:18px}
+    .dish h3{margin:0 0 4px 0;font-size:1.02rem;font-weight:800}
+    .dish p{margin:0;color:#666}
+    
+    
+    footer{background:var(--footer);margin-top:50px}
+    .footer-inner{
+        max-width:1100px;
+        margin:0 auto;
+        padding:22px 20px;
+        border: 1px solid gray;
+        background-color: #8b8686;
+    }
+  
+    .foot-cols{font-size:0}
+    .foot-left,.foot-right{display:inline-block;vertical-align:middle;font-size:16px}
+    .foot-left{width:50%}
+    .foot-right{width:50%;text-align:right}
+    .social a{display:block;color:#ffffff;font-weight:800;}
+    
+    /* ===== Mostrar apenas a seção clicada (CSS puro com :target) ===== */
+    main section { display: none; }
+    main section:target { display: block; }
+    /* Se nenhuma âncora for clicada, mostra a primeira seção (Entradas) */
+    main section:first-of-type { display: block; }
